@@ -50,4 +50,5 @@ Several areas that gain bikes in the morning experience the opposite pattern in 
 bike-sharing systems may require active rebalancing.
 The analysis measures averages net bike movement rather than actual bicycle availability at individual stations.
 
-
+Video Presentation
+https://www.loom.com/share/e5f413b5d7c14f3383fbc2a6dd7d93f0
